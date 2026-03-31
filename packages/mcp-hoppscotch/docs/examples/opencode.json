@@ -1,0 +1,21 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "mcp": {
+    "hoppscotch": {
+      "type": "local",
+      "enabled": true,
+      "command": [
+        "npm",
+        "run",
+        "start",
+        "--prefix",
+        "/home/dev-s/projects/mcps/mcp-hoppscotch"
+      ],
+      "environment": {
+        "HOPPSCOTCH_MCP_DATA_FILE": "/home/dev-s/projects/mcps/mcp-hoppscotch/data/hoppscotch-data.json",
+        "HOPPSCOTCH_MCP_EXPORT_DIR": "/home/dev-s/projects/mcps/mcp-hoppscotch/exports"
+      },
+      "timeout": 10000
+    }
+  }
+}

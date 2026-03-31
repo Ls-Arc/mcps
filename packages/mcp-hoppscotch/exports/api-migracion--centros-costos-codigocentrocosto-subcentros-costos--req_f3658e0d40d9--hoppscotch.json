@@ -1,0 +1,102 @@
+[
+  {
+    "v": 11,
+    "id": "col_8ca4b334076f",
+    "name": "api-migracion",
+    "folders": [
+      {
+        "v": 2,
+        "id": "fld_lookups",
+        "name": "lookups",
+        "folders": [
+          {
+            "v": 2,
+            "id": "fld_lookups--contabilidad",
+            "name": "contabilidad",
+            "folders": [],
+            "requests": [
+              {
+                "v": "17",
+                "id": "req_f3658e0d40d9",
+                "name": "centros-costos/{codigoCentroCosto}/subcentros-costos",
+                "method": "GET",
+                "endpoint": "http://192.168.0.119:8501/api/lookups/contabilidad/centros-costos/1/subcentros-costos",
+                "params": [
+                  {
+                    "key": "codigo_opcion",
+                    "value": "1008",
+                    "active": true,
+                    "description": ""
+                  },
+                  {
+                    "key": "buscar",
+                    "value": "",
+                    "active": false,
+                    "description": ""
+                  },
+                  {
+                    "key": "estado",
+                    "value": "true",
+                    "active": false,
+                    "description": ""
+                  },
+                  {
+                    "key": "per_page",
+                    "value": "15",
+                    "active": false,
+                    "description": ""
+                  }
+                ],
+                "headers": [
+                  {
+                    "key": "Accept",
+                    "value": "application/json",
+                    "active": true,
+                    "description": ""
+                  },
+                  {
+                    "key": "Content-Type",
+                    "value": "application/json",
+                    "active": true,
+                    "description": ""
+                  }
+                ],
+                "auth": {
+                  "authType": "inherit",
+                  "authActive": true
+                },
+                "preRequestScript": "",
+                "testScript": "",
+                "body": {
+                  "contentType": null,
+                  "body": ""
+                },
+                "responses": {},
+                "description": "Lookup de subcentros de costos filtrados por centro de costo. Ruta verificada en routes/api_lookups.php."
+              }
+            ],
+            "auth": {
+              "authType": "inherit",
+              "authActive": true
+            },
+            "headers": []
+          }
+        ],
+        "requests": [],
+        "auth": {
+          "authType": "inherit",
+          "authActive": true
+        },
+        "headers": []
+      }
+    ],
+    "requests": [],
+    "auth": {
+      "authType": "inherit",
+      "authActive": true
+    },
+    "headers": [],
+    "variables": [],
+    "description": ""
+  }
+]

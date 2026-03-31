@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "hoppscotch": {
+      "command": "npm",
+      "args": [
+        "run",
+        "start",
+        "--prefix",
+        "/home/dev-s/projects/mcps/mcp-hoppscotch"
+      ],
+      "env": {
+        "HOPPSCOTCH_MCP_DATA_FILE": "/home/dev-s/projects/mcps/mcp-hoppscotch/data/hoppscotch-data.json",
+        "HOPPSCOTCH_MCP_EXPORT_DIR": "/home/dev-s/projects/mcps/mcp-hoppscotch/exports"
+      }
+    }
+  }
+}
